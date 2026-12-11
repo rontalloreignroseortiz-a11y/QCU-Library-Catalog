@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Register at QCU BATASAN</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="signup.js" defer></script>
+<body>
+
+     <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Log in</a></li>
+          
+          
+        </ul>
+
+        <form class="search-bar" role="search" action="search.html" method="get">
+          <label for="search" class="visually-hidden">Search</label>
+          <input type="search" id="search" name="q" placeholder="Search the catalog">
+          <button type="submit" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </form>
+
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-ghost">Log in</a>
+          <a href="SignUp.html" class="btn btn-primary">Sign up</a>
+        </div>
+      </nav>
+      
+  
+    <div class="signup-container">
+      <div class="signup-form">
+      <h1>Sign Up</h1>
+      <h3>Personal Information</h3>
+      <form id="signup-form">
+
+      
+    <label>Last Name:</label><br>
+    <input types="text" value="" placeholder="" name="txt-fullname"><br><br>
+    <label>First Name:</label><br>   
+    <input types="text" value="" placeholder="" name="txt-fullname"><br><br>  
+    <label>Middle Initial:</label><br>
+    <input types="text" value="" placeholder="" name="txt-fullname"><br><br>
+    <label>Address:</label><br><br>
+    <textarea></textarea><br><br>
+    <label>Birthday:</label><br>
+    <input type="date"><br><br>
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male">Male <input type="radio" name="gender" value="Female">Female<br><br>
+    <label>Contact Number:</label><br>
+    <input types="text" value="" placeholder="" name="txt-fullname"><br>
+    
+    <h2 style="font-family: Arial, sans-serif; font-weight: bold; font-style: italic;">Program</h2>
+    
+    <label>Program:</label><br>
+    <select name="program"><br>
+
+      <option value="1st year">BSIT</option>
+      <option value="2nd year">BSENTREP</option>
+      <option value="3rd year">EDUC</option>
+
+    
+    </select><br><br> 
+    
+    <label>Year Level:</label><br>
+    <select name="program"><br>
+
+      <option value="1st year">1st year</option>
+      <option value="2nd year">2nd year</option>
+
+    </select><br><br> 
+    
+    
+    
+
+    <label>Username:</label>
+<input type="text" id="username" required>
+
+<label>Password:</label>
+<input type="password" id="password" required>
+
+<label>Confirm Password:</label>
+<input type="password" id="confirmPassword" required>
+
+<input type="submit" value="Sign Up">
+
+  </form>
+    </div>
+    <div class="signup-welcome">
+      <h2>Welcome to Our Library</h2>
+      <p>Join our community of learners and researchers. Sign up now to access our vast collection of resources.
+      </p>
+    </div>
+  </div>
+</body>
+</html>  

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> QCU LIBRARY </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo"> LIBRARY </a>
+
+      <!-- Mobile menu toggle (no JavaScript needed) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+      <label for="menu-toggle" class="menu-button" aria-hidden="true">
+      </label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+         
+          
+        </ul>
+
+        
+        
+<div class="auth-buttons">
+
+  <a href="login.html" class="btn btn-ghost" id="loginLink">
+    Log in
+  </a>
+
+  <a href="signup.html" class="btn btn-primary" id="signupLink">
+    Sign up
+  </a>
+
+  <span id="userDisplay" style="display: none; color: #5bc4bd; font-weight: bold;">
+  </span>
+
+  <button type="button" id="logoutBtn" class="btn btn-ghost" style="display: none;">
+    Logout
+  </button>
+
+</div>
+
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+   
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-inner">
+
+    <h1 id="heroTitle">
+      Find what you're looking for, all in one place.
+    </h1>
+
+    <p id="heroDescription">
+      Browse our catalog, save your favorites, and keep everything organized with a free account.
+    </p>
+
+    <div class="hero-actions" id="heroActions">
+
+      <a href="catalog.html" class="btn btn-primary btn-large">
+        Browse the catalog
+      </a>
+
+      <a href="signup.html" class="btn btn-outline btn-large" id="createAccountBtn">
+        Create an account
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Featured items -->
+    <section class="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured in the catalog</h2>
+          <a href="catalog.html">See all items</a>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-image"></div>
+            <h3>Item name</h3>
+            <p>Short description of the item goes here.</p>
+          </article>
+          <article class="card">
+            <div class="card-image"></div>
+            <h3>Item name</h3>
+            <p>Short description of the item goes here.</p>
+          </article>
+          <article class="card">
+            <div class="card-image"></div>
+            <h3>Item name</h3>
+            <p>Short description of the item goes here.</p>
+          </article>
+          <article class="card">
+            <div class="card-image"></div>
+            <h3>Item name</h3>
+            <p>Short description of the item goes here.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 YourSite. All rights reserved.</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="about.html">About</a></li>
+        
+      </ul>
+      <p></p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
+ 

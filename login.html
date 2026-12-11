@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QCU BATASAN - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="login.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Catalog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="login.html" class="active">Log in</a></li>
+        </ul>
+    </nav>
+
+    <!-- Login Section -->
+    <div class="login-section">
+
+        <div class="login-container">
+
+            <h1>QCU LIBRARY</h1>
+            <h2>Welcome Back!</h2>
+
+            <p>Log in to access your library account.</p>
+
+            <form id="loginForm">
+
+                <label for="username">Username or Email:</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username or email"
+                    required
+                >
+
+                <label for="password">Password:</label>
+
+                <div class="password-container">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button type="button" id="togglePassword">
+                        Show
+                    </button>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    LOG IN
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <div class="signup-link">
+                <p>Don't have an account?</p>
+                <a href="SignUp.html">Create an Account</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+<nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+          
+          
+        </ul>
+
+        <form class="search-bar" role="search" action="search.html" method="get">
+          <label for="search" class="visually-hidden">Search</label>
+          <input type="search" id="search" name="q" placeholder="Search the catalog">
+          <button type="submit" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </form>
+
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-ghost">Log in</a>
+          <a href="SignUp.html" class="btn btn-primary">Sign up</a>
+        </div>
+      </nav>
